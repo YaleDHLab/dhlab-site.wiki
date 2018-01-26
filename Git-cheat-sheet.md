@@ -34,5 +34,7 @@ _if yarn isn't installed, type `brew install yarn`_
 # Additional git commands
 
 rename a branch you're on with `git branch -m new-name`
-undo a commit with 'git reset head~1' with 1 being the number of commits to undo
-remove a file by deleting locally and also with 'git add -u filename'
+
+undo a commit with `git reset head~1` with 1 being the number of commits to undo
+
+remove a file by deleting locally and also with `git add -u filename`
