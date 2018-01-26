@@ -38,3 +38,5 @@ rename a branch you're on with `git branch -m new-name`
 undo a commit with `git reset head~1` with 1 being the number of commits to undo
 
 remove a file by deleting locally and also with `git add -u filename`
+
+find files with a key word with `git grep -l keyword` - this will list all files that contain that word
